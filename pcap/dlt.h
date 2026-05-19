@@ -1677,6 +1677,11 @@
 #define DLT_DEBUG_ONLY		303
 
 /*
+ * Packet Architects tag format for cores using the 2-byte port+queue header.
+ */
+#define DLT_DSA_TAG_PASW_PQ	304
+
+/*
  * In case the code that includes this file (directly or indirectly)
  * has also included OS files that happen to define DLT_HIGH_MATCHING_MAX,
  * with a different value (perhaps because that OS hasn't picked up
@@ -1686,6 +1691,6 @@
 #ifdef DLT_HIGH_MATCHING_MAX
 #undef DLT_HIGH_MATCHING_MAX
 #endif
-#define DLT_HIGH_MATCHING_MAX	303	/* highest value in the "matching" range */
+#define DLT_HIGH_MATCHING_MAX	304	/* highest value in the "matching" range */
 
 #endif /* !defined(lib_pcap_dlt_h) */

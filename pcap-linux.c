@@ -5709,6 +5709,12 @@ static struct dsa_proto {
 	 *    https://elixir.bootlin.com/linux/v6.13.2/source/net/dsa/tag_xrs700x.c
 	 */
 	{ "xrs700x", DLT_DEBUG_ONLY },
+
+	/*
+	 * Type 2, with self-assigned EtherType 0x9998/0x9999 for
+	 * FROM_CPU/TO_CPU frames, respectively.
+      	 */
+	{ "pasw-pq", DLT_DSA_TAG_PASW_PQ },
 };
 
 /*
